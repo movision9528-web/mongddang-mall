@@ -1,0 +1,426 @@
+{
+ "updated": "2026-12-07",
+ "brand": "Mongddang",
+ "usdRate": 1317.6,
+ "notices": {
+  "affiliate": "Our own English-language books link straight to their Amazon listing. No affiliate links are used on these shelves yet."
+ },
+ "source": {
+  "revenue": "SmartScout, Top Amazon Product Categories by Monthly Revenue (2026-07-14)",
+  "bestsellers": "Amazon Best Sellers, category pages (checked 2026-08-25 / 2026-11-09)"
+ },
+ "sites": [
+  {
+   "rank": 1,
+   "slug": "health-household",
+   "key": "household",
+   "name": "Health & Household",
+   "accent": "#2F7A55",
+   "blurb": "The everyday restock — laundry, bathroom, paper goods and the small organisers that keep a house running.",
+   "rate": "up to 2%",
+   "audience": "Female-skewed, repeat purchase",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/health-household/",
+   "rev": 4.44,
+   "yoy": 30,
+   "A": 100.0,
+   "B": 100.0,
+   "total": 100.0,
+   "links": 0,
+   "noLinkItems": ""
+  },
+  {
+   "rank": 2,
+   "slug": "beauty",
+   "key": "beauty",
+   "name": "Beauty & Personal Care",
+   "accent": "#A6396E",
+   "blurb": "Skincare and body care you actually finish — the bottles people reorder.",
+   "rate": "up to 3%",
+   "audience": "Female-skewed, high repeat",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/beauty/",
+   "rev": 2.96,
+   "yoy": 27,
+   "A": 51.0,
+   "B": 92.9,
+   "total": 72.0,
+   "links": 0,
+   "noLinkItems": ""
+  },
+  {
+   "rank": 3,
+   "slug": "home-kitchen",
+   "key": "homekitchen",
+   "name": "Home & Kitchen",
+   "accent": "#C05621",
+   "blurb": "Pans, containers and little kitchen helpers that make dinner easier on a weeknight.",
+   "rate": "up to 2%",
+   "audience": "Female-skewed, giftable",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/home-kitchen/",
+   "rev": 4.23,
+   "yoy": 9,
+   "A": 93.0,
+   "B": 50.0,
+   "total": 71.5,
+   "links": 0,
+   "noLinkItems": ""
+  },
+  {
+   "rank": 4,
+   "slug": "grocery",
+   "key": "grocery",
+   "name": "Grocery & Gourmet Food",
+   "accent": "#8A6D1B",
+   "blurb": "Pantry staples, freezer favourites and snacks the whole family eats.",
+   "rate": "up to 2%",
+   "audience": "Female-skewed, weekly restock",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/grocery/",
+   "rev": 1.57,
+   "yoy": 24,
+   "A": 5.0,
+   "B": 85.7,
+   "total": 45.4,
+   "links": 0,
+   "noLinkItems": ""
+  },
+  {
+   "rank": 5,
+   "slug": "patio-garden",
+   "key": "patio",
+   "name": "Patio, Lawn & Garden",
+   "accent": "#3F7D5A",
+   "blurb": "Balcony, porch and garden bits for the warmer months.",
+   "rate": "up to 2%",
+   "audience": "Female-skewed home & garden",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/patio-garden/",
+   "rev": 2.3,
+   "yoy": 12,
+   "A": 29.1,
+   "B": 57.1,
+   "total": 43.1,
+   "links": 0,
+   "noLinkItems": "Owala FreeSip water bottle · Amazon Basics microfiber sheet set · clear shower curtain liner"
+  },
+  {
+   "rank": 6,
+   "slug": "clothing",
+   "key": "clothing",
+   "name": "Clothing, Shoes & Jewelry",
+   "accent": "#8A4A16",
+   "blurb": "Winter layers, comfortable shoes and the bags that go with everything.",
+   "rate": "up to 3%",
+   "audience": "Female-skewed, seasonal",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/clothing/",
+   "rev": 3.77,
+   "yoy": -12,
+   "A": 77.8,
+   "B": 0.0,
+   "total": 38.9,
+   "links": 0,
+   "noLinkItems": ""
+  },
+  {
+   "rank": 7,
+   "slug": "pets",
+   "key": "pets",
+   "name": "Pet Supplies",
+   "accent": "#7A5AA8",
+   "blurb": "Litter, food and pads — the things pet owners reorder on a schedule.",
+   "rate": "up to 2%",
+   "audience": "Female-skewed, subscription-like",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/pets/",
+   "rev": 1.42,
+   "yoy": 16,
+   "A": 0.0,
+   "B": 66.7,
+   "total": 33.4,
+   "links": 0,
+   "noLinkItems": "Dr. Elsey’s Ultra clumping cat litter · Purina Fancy Feast Gravy Lovers 30-can pack · Amazon Basics puppy pee pads"
+  },
+  {
+   "rank": 8,
+   "slug": "sports-outdoors",
+   "key": "outdoors",
+   "name": "Sports & Outdoors",
+   "accent": "#B4871B",
+   "blurb": "Cold-weather gear for walks, school runs and outdoor work.",
+   "rate": "up to 3%",
+   "audience": "Neutral",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/sports-outdoors/",
+   "rev": 1.72,
+   "yoy": 8,
+   "A": 9.9,
+   "B": 47.6,
+   "total": 28.8,
+   "links": 0,
+   "noLinkItems": ""
+  },
+  {
+   "rank": 9,
+   "slug": "electronics",
+   "key": "electronics",
+   "name": "Electronics",
+   "accent": "#2F55B5",
+   "blurb": "Chargers, smart plugs and small appliances that fix one daily annoyance.",
+   "rate": "up to 1%",
+   "audience": "Male-skewed — ranked lower for this audience",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/electronics/",
+   "rev": 3.18,
+   "yoy": 21,
+   "A": 58.3,
+   "B": 78.6,
+   "total": 68.4,
+   "links": 0,
+   "noLinkItems": ""
+  },
+  {
+   "rank": 10,
+   "slug": "tools",
+   "key": "tools",
+   "name": "Tools & Home Improvement",
+   "accent": "#4A4E69",
+   "blurb": "Small fixes around the house.",
+   "rate": "up to 2%",
+   "audience": "Male-skewed — ranked last for this audience",
+   "url": "https://movision9528-web.github.io/mongddang-mall/en/tools/",
+   "rev": 1.8,
+   "yoy": 3,
+   "A": 12.6,
+   "B": 35.7,
+   "total": 24.2,
+   "links": 0,
+   "noLinkItems": "Amazon Basics copy paper · velvet hangers 50-pack · Barossa clear shower curtain liner"
+  }
+ ],
+ "books": [
+  {
+   "slug": "magical-europe",
+   "vol": 1,
+   "title": "Magical Europe Coloring Book",
+   "sub": "A fairy coloring book through Paris, castles and canals",
+   "spec": "104 pages · 8.5 × 11 in · ages 4–8",
+   "price": "",
+   "status": "published",
+   "url": "https://www.amazon.com/dp/B0HT5R17PL",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/magical-europe.jpg",
+   "brand": "Mongddang",
+   "pairs": []
+  },
+  {
+   "slug": "wonderful-asia",
+   "vol": 2,
+   "title": "Wonderful Asia Coloring Book",
+   "sub": "Pagodas, lanterns and lotus ponds, page by page",
+   "spec": "104 pages · 8.5 × 11 in · ages 4–8",
+   "price": "",
+   "status": "published",
+   "url": "https://www.amazon.com/dp/B0HTDQ97H6",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/wonderful-asia.jpg",
+   "brand": "Mongddang",
+   "pairs": []
+  },
+  {
+   "slug": "animals-gods-dinosaurs",
+   "vol": 3,
+   "title": "Animals – Gods - Dinosaurs Coloring Book",
+   "sub": "Big bold animals, friendly gods and dinosaurs",
+   "spec": "8.5 × 11 in · ages 4–8",
+   "price": "",
+   "status": "published",
+   "url": "https://www.amazon.com/s?k=Animals+Gods+Dinosaurs+Coloring+Book+Mongddang&i=stripbooks",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/animals-gods-dinosaurs.jpg",
+   "brand": "Mongddang",
+   "pairs": []
+  },
+  {
+   "slug": "unique-delicious-fruits",
+   "vol": 4,
+   "title": "Unique and Delicious Fruits",
+   "sub": "41 fruits + 9 bonus pages = 50 big pages to color",
+   "spec": "104 pages · 8.5 × 11 in · ages 4–8",
+   "price": "$9.99",
+   "status": "coming_soon",
+   "url": "",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/unique-delicious-fruits.jpg",
+   "brand": "Mongddang",
+   "pairs": []
+  },
+  {
+   "slug": "amazing-africa",
+   "vol": 5,
+   "title": "Amazing Africa: 50 Coloring Pages",
+   "sub": "A safari of 50 bold pages — lions, elephants, baobabs",
+   "spec": "104 pages · 8.5 × 11 in · ages 4–8",
+   "price": "$9.99",
+   "status": "coming_soon",
+   "url": "",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/amazing-africa.jpg",
+   "brand": "Mongddang",
+   "pairs": []
+  },
+  {
+   "slug": "cozy-valentine",
+   "vol": 6,
+   "title": "Cozy Valentine: Bold & Easy",
+   "sub": "Bold and easy pages for a cozy February",
+   "spec": "104 pages · 8.5 × 11 in · teens & adults",
+   "price": "$9.99",
+   "status": "coming_soon",
+   "url": "",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/cozy-valentine.jpg",
+   "brand": "Mongddang",
+   "pairs": [
+    {
+     "kind": "Heart candle",
+     "why": "A February prop to sit beside the heart pages"
+    },
+    {
+     "kind": "Pastel markers",
+     "why": "Six pastel markers are enough to fill the bold shapes"
+    },
+    {
+     "kind": "Heart bookmark",
+     "why": "Cut a coloured heart page into a bookmark"
+    }
+   ]
+  },
+  {
+   "slug": "goodnight-little-cloud",
+   "vol": 7,
+   "title": "Goodnight, Little Cloud",
+   "sub": "A gentle bedtime story with Pip, book 1",
+   "spec": "32 full-colour pages · 8.5 × 8.5 in · ages 2–6",
+   "price": "$3.99 eBook · $12.99 paperback",
+   "status": "coming_soon",
+   "url": "",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/goodnight-little-cloud.jpg",
+   "brand": "Mongddang",
+   "pairs": [
+    {
+     "kind": "Star night light",
+     "why": "The same stars Pip counts before he falls asleep"
+    },
+    {
+     "kind": "Baby blanket",
+     "why": "A cloud-soft blanket for the bedtime read-aloud"
+    },
+    {
+     "kind": "Cloud cushion",
+     "why": "Shaped like Pip, so the book carries into play"
+    }
+   ]
+  },
+  {
+   "slug": "cozy-nights",
+   "vol": 8,
+   "title": "Cozy Nights: Bold & Easy",
+   "sub": "48 big, bold and simple designs for calm evenings",
+   "spec": "100 pages · 8.5 × 8.5 in · teens, adults & beginners",
+   "price": "$9.99",
+   "status": "ready",
+   "url": "",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/cozy-nights.jpg",
+   "brand": "Moonlit Line · Daniel Moon",
+   "pairs": [
+    {
+     "kind": "LED candle & fairy lights",
+     "why": "Same candle as the cover, no open flame"
+    },
+    {
+     "kind": "Soft throw blanket",
+     "why": "A throw for your knees, like the blanket page"
+    },
+    {
+     "kind": "Sleep mask",
+     "why": "Colour, then sleep — the mask closes the routine"
+    },
+    {
+     "kind": "48 coloured pencils",
+     "why": "Bold lines fill beautifully with pencils alone"
+    }
+   ]
+  },
+  {
+   "slug": "little-corner-cafe",
+   "vol": 9,
+   "title": "Little Corner Café: Bold & Easy",
+   "sub": "48 big, bold designs of coffee, cake and cozy corners",
+   "spec": "100 pages · 8.5 × 8.5 in · teens, adults & beginners",
+   "price": "$9.99",
+   "status": "ready",
+   "url": "",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/little-corner-cafe.jpg",
+   "brand": "Little Corner Press · Clara Mo",
+   "pairs": [
+    {
+     "kind": "Ceramic mug",
+     "why": "The same mug you colour, in your hand"
+    },
+    {
+     "kind": "Pastel markers",
+     "why": "Cakes and lattes love pastel ink"
+    },
+    {
+     "kind": "Heart candle",
+     "why": "A heart candle for the café table"
+    },
+    {
+     "kind": "Bookmark set",
+     "why": "Cut a coloured page into a bookmark"
+    }
+   ]
+  },
+  {
+   "slug": "gift-of-ordinary-days",
+   "vol": 10,
+   "title": "The Gift of Ordinary Days",
+   "sub": "Essays on gratitude, family, and the small things that stay",
+   "spec": "112 pages · 6 × 9 in · hardcover · essays",
+   "price": "$18.99",
+   "status": "ready",
+   "url": "",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/gift-of-ordinary-days.jpg",
+   "brand": "Ordinary Days Essays · Vol. 1",
+   "pairs": [
+    {
+     "kind": "Bookmark set",
+     "why": "One essay a night, marked with a quiet bookmark"
+    },
+    {
+     "kind": "Reading light",
+     "why": "For one more essay after the lights go out"
+    },
+    {
+     "kind": "Note cards",
+     "why": "Turns the thank-you page into a real letter"
+    }
+   ]
+  },
+  {
+   "slug": "light-you-keep",
+   "vol": 11,
+   "title": "The Light You Keep",
+   "sub": "Essays on the people who made us",
+   "spec": "112 pages · 6 × 9 in · hardcover · essays",
+   "price": "$18.99",
+   "status": "ready",
+   "url": "",
+   "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/light-you-keep.jpg",
+   "brand": "Ordinary Days Essays · Vol. 2",
+   "pairs": [
+    {
+     "kind": "Small mood lamp",
+     "why": "The light in the title, kept on a bedside table"
+    },
+    {
+     "kind": "Tea lights",
+     "why": "One short essay, one small flame"
+    },
+    {
+     "kind": "Mug",
+     "why": "An evening tea next to the book"
+    }
+   ]
+  }
+ ],
+ "items": []
+}
