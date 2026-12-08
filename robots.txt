@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://movision9528-web.github.io/mongddang-mall/sitemap.xml
