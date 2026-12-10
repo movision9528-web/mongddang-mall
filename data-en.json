@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "brand": "Mongddang",
  "usdRate": 1317.6,
  "notices": {
@@ -264,8 +264,8 @@
    "sub": "Bold and easy pages for a cozy February",
    "spec": "104 pages · 8.5 × 11 in · teens & adults",
    "price": "$9.99",
-   "status": "coming_soon",
-   "url": "",
+   "status": "published",
+   "url": "https://www.amazon.com/dp/B0HVCBGZDS",
    "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/cozy-valentine.jpg",
    "brand": "Mongddang",
    "pairs": [
@@ -290,8 +290,8 @@
    "sub": "A gentle bedtime story with Pip, book 1",
    "spec": "32 full-colour pages · 8.5 × 8.5 in · ages 2–6",
    "price": "$3.99 eBook · $12.99 paperback",
-   "status": "coming_soon",
-   "url": "",
+   "status": "published",
+   "url": "https://www.amazon.com/dp/B0HV41FB7H",
    "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/goodnight-little-cloud.jpg",
    "brand": "Mongddang",
    "pairs": [
@@ -376,8 +376,8 @@
    "sub": "Essays on gratitude, family, and the small things that stay",
    "spec": "112 pages · 6 × 9 in · hardcover · essays",
    "price": "$18.99",
-   "status": "ready",
-   "url": "",
+   "status": "published",
+   "url": "https://www.amazon.com/dp/B0HVCDF2ZF",
    "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/gift-of-ordinary-days.jpg",
    "brand": "Ordinary Days Essays · Vol. 1",
    "pairs": [
@@ -402,8 +402,8 @@
    "sub": "Essays on the people who made us",
    "spec": "112 pages · 6 × 9 in · hardcover · essays",
    "price": "$18.99",
-   "status": "ready",
-   "url": "",
+   "status": "published",
+   "url": "https://www.amazon.com/dp/B0HVB67NQP",
    "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/light-you-keep.jpg",
    "brand": "Ordinary Days Essays · Vol. 2",
    "pairs": [
