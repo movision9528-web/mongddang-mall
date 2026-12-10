@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "brand": "Mongddang",
  "usdRate": 1317.6,
  "notices": {
@@ -264,8 +264,8 @@
    "sub": "Bold and easy pages for a cozy February",
    "spec": "104 pages · 8.5 × 11 in · teens & adults",
    "price": "$9.99",
-   "status": "coming_soon",
-   "url": "",
+   "status": "published",
+   "url": "https://www.amazon.com/dp/B0HVCBGZDS",
    "img": "https://movision9528-web.github.io/mongddang-mall/assets/books/cozy-valentine.jpg",
    "brand": "Mongddang",
    "pairs": [
